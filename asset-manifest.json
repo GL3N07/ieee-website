@@ -1,0 +1,16 @@
+{
+  "files": {
+    "main.css": "/ieee/static/css/main.5c84ba05.css",
+    "main.js": "/ieee/static/js/main.d0ec9eff.js",
+    "static/js/787.7924eb40.chunk.js": "/ieee/static/js/787.7924eb40.chunk.js",
+    "static/media/home-background.jpg": "/ieee/static/media/home-background.030667c5c9b7e18af59a.jpg",
+    "index.html": "/ieee/index.html",
+    "main.5c84ba05.css.map": "/ieee/static/css/main.5c84ba05.css.map",
+    "main.d0ec9eff.js.map": "/ieee/static/js/main.d0ec9eff.js.map",
+    "787.7924eb40.chunk.js.map": "/ieee/static/js/787.7924eb40.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.5c84ba05.css",
+    "static/js/main.d0ec9eff.js"
+  ]
+}
